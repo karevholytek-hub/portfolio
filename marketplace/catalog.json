@@ -313,5 +313,52 @@
         "src": "media/mens-gloves/08.webp"
       }
     ]
+  },
+  {
+    "id": "delonghi-rivelia",
+    "title": "Кофемашина De’Longhi Rivelia",
+    "desc": "Демонстрационная серия карточек товара: предметная и lifestyle-съёмка, инфографика. Технические характеристики и детали модели требуют подтверждения.",
+    "media": [
+      {
+        "kind": "image",
+        "name": "Главная фотография.webp",
+        "src": "media/delonghi-rivelia/01.webp"
+      },
+      {
+        "kind": "image",
+        "name": "Кофейня у вас дома.webp",
+        "src": "media/delonghi-rivelia/02.webp"
+      },
+      {
+        "kind": "image",
+        "name": "Аромат свежемолотого кофе.webp",
+        "src": "media/delonghi-rivelia/03.webp"
+      },
+      {
+        "kind": "image",
+        "name": "Молочная пенка.webp",
+        "src": "media/delonghi-rivelia/04.webp"
+      },
+      {
+        "kind": "image",
+        "name": "Сенсорное управление.webp",
+        "src": "media/delonghi-rivelia/05.webp"
+      },
+      {
+        "kind": "image",
+        "name": "Стиль и компактность.webp",
+        "src": "media/delonghi-rivelia/06.webp"
+      },
+      {
+        "kind": "image",
+        "name": "Простой уход.webp",
+        "src": "media/delonghi-rivelia/07.webp"
+      },
+      {
+        "kind": "image",
+        "name": "Маленькая роскошь каждого дня.webp",
+        "src": "media/delonghi-rivelia/08.webp"
+      }
+    ]
   }
 ]
