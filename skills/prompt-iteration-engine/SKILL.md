@@ -37,6 +37,8 @@ description: Проверяемый цикл генерации и улучше�
 
 Локальный runner: skills/prompt-iteration-engine/run_loop.py, пример параметров: example_config.json. Он принимает уже настроенные внешние CLI генератора и QA, не вызывает сам облачную модель и не создаёт фоновые задачи без запуска; результаты проверок передаются через JSON. Параметр requires_human_review=true по умолчанию: машинный геометрический PASS заканчивается NEEDS_REVIEW, а не вымышленной экспертной оценкой. MAX_ATTEMPTS ограничен.
 
+**Контракт runner:** для каждого запуска отдельный пустой `work_dir`; прежние файлы не переиспользовать. В ответе checker обязательны JSON boolean `hard_gates_passed` и `manual_review_required`, массив `failures`, оценка `score` — null или конечное число 0..100. Если checker возвращает `artifact_sha256`, он должен совпадать с проверяемым файлом; изменение файла в ходе проверки запрещено. Код 0 означает только `PASS_AUTOMATED`, код 2 — в том числе `NEEDS_REVIEW`. Перед публикацией сверять статус и хэш артефакта; не трактовать автоматический PASS как экспертное одобрение. Для совместимости проверить каждый фактический адаптер. Регрессии: `python -m unittest discover -s tests -p test_iteration_gate.py -v`.
+
 При генерации прямо в ChatGPT без внешнего CLI используйте те же шаги последовательно в текущем задании. Не обещайте работу после завершения ответа без реально созданного расписания.
 
 **Смежные навыки:** skills/jewelry-design-qa/SKILL.md; .agents/skills/visual-acceptance-gate/SKILL.md; .agents/skills/wow-art-direction-gate/SKILL.md; .agents/skills/photorealism-qa/SKILL.md.
